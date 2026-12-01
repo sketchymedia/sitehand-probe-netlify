@@ -1,0 +1,17 @@
+---
+interface Props {
+  heading?: string;
+  text?: string;
+}
+
+const {
+  heading = 'Ready to try a change of your own?',
+  text = 'Open any page, pick a sentence and see how quickly the new words go live on the site for every visitor.',
+} = Astro.props;
+---
+
+<section>
+  <h2>{heading}</h2>
+  <p>{text}</p>
+  <a href="/about">Get started now</a>
+</section>

@@ -1,6 +1,8 @@
 ---
 import { getCollection, render } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
+import Header from '../../components/Header.astro';
+import Footer from '../../components/Footer.astro';
 
 export async function getStaticPaths() {
   const notes = await getCollection('notes');
@@ -14,7 +16,11 @@ const { entry } = Astro.props;
 const { Content } = await render(entry);
 ---
 
-<Layout title={entry.data.title}>
-  <h1>{entry.data.title}</h1>
-  <Content />
+<Layout title={entry.data.title} description={entry.data.description}>
+  <Header />
+  <main>
+    <h1>{entry.data.title}</h1>
+    <Content />
+  </main>
+  <Footer />
 </Layout>

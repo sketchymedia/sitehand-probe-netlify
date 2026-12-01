@@ -1,22 +1,36 @@
 ---
 import { getCollection } from 'astro:content';
 import Layout from '../layouts/Layout.astro';
-import Card from '../components/Card.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import Hero from '../components/sections/Hero.astro';
+import Features from '../components/sections/Features.astro';
+import Pricing from '../components/sections/Pricing.astro';
+import Faq from '../components/sections/Faq.astro';
+import Cta from '../components/sections/Cta.astro';
 
 const notes = await getCollection('notes');
 ---
 
-<Layout title="sitehand probe netlify">
-  <h1>sitehand probe netlify</h1>
-  <p>This is a small test site used to check how Sitehand edits a real Astro project.</p>
-  <p><a href="/about">Read about us</a></p>
-  <Card title="Fast pages" text="Every page is plain HTML built ahead of time." />
-  <Card title="Plain words" text="The copy is short and easy to read." />
-  <Card title="Easy edits" text="Each line of text can be changed without code." />
-  <h2>Notes</h2>
-  <ul>
-    {notes.map((note) => (
-      <li><a href={`/notes/${note.id}/`}>{note.data.title}</a></li>
-    ))}
-  </ul>
+<Layout title="sitehand probe netlify" description="A small test website used to check how page text can be edited and published on a real host.">
+  <Header />
+  <main>
+    <Hero />
+    <Features />
+    <Pricing />
+    <Faq />
+    <section>
+      <h2>Latest notes</h2>
+      <ul>
+        {notes.map((note) => (
+          <li>
+            <a href={`/notes/${note.id}/`}>{note.data.title}</a>
+            <p>{note.data.description}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+    <Cta />
+  </main>
+  <Footer />
 </Layout>

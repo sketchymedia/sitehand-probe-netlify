@@ -1,0 +1,23 @@
+---
+const features = [
+  { title: 'Fast pages', description: 'Every page is built ahead of time, so it opens quickly on any phone or laptop.' },
+  { title: 'Plain words', description: 'The copy is short and direct, so visitors can read a whole section in a few seconds.' },
+  { title: 'Easy edits', description: 'Each heading and sentence can be changed in place without opening a code editor.' },
+  { title: 'Safe changes', description: 'Every edit is saved as a small change that can be checked and undone at any time.' },
+  { title: 'Clear history', description: 'You can see who changed which line and when, right next to the page itself.' },
+  { title: 'Works anywhere', description: 'The same site runs on several hosts, so you can move it whenever you need to.' },
+];
+---
+
+<section id="features">
+  <h2>Everything a small site needs</h2>
+  <p>These six parts cover most of what a simple marketing page has to do from day one, and each of them works without any extra setup or plugins.</p>
+  <div class="grid">
+    {features.map((feature) => (
+      <article>
+        <h3>{feature.title}</h3>
+        <p>{feature.description}</p>
+      </article>
+    ))}
+  </div>
+</section>

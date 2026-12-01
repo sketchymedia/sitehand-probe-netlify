@@ -1,0 +1,22 @@
+---
+const faqs = [
+  { question: 'What is this site for?', answer: 'It is a small test site. It lets us check that editing works on a real host before anything else is built on top of it.' },
+  { question: 'Do I need to write code to make changes?', answer: 'No. You click on a line of text, type the new words and save the change.' },
+  { question: 'What happens after I save an edit?', answer: 'The change is stored with the rest of the project. The host then builds the site again, which usually takes about a minute.' },
+  { question: 'Can I undo a change I made by mistake?', answer: 'Yes. Every change is kept in the history, so an older version of any line can be brought back.' },
+  { question: 'Which hosts does this site run on?', answer: 'The same pages are published on more than one host. That way we can compare how each one handles a new build.' },
+];
+---
+
+<section id="faq">
+  <h2>Questions and answers</h2>
+  <p>Short answers to the things people ask most often about this probe. If your question is not here, send it to us and we will add it.</p>
+  <dl>
+    {faqs.map((faq) => (
+      <div>
+        <dt>{faq.question}</dt>
+        <dd>{faq.answer}</dd>
+      </div>
+    ))}
+  </dl>
+</section>

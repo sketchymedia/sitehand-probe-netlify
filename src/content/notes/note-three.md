@@ -1,6 +1,7 @@
 ---
 title: Note three
-description: The third short probe note.
+description: A short note on what changes when you edit this site.
 ---
 
-This is the third probe note.
+Each edit becomes a small commit in the project repository.
+The host then builds the site again and the change goes live.
