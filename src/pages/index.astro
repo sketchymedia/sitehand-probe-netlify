@@ -1,0 +1,22 @@
+---
+import { getCollection } from 'astro:content';
+import Layout from '../layouts/Layout.astro';
+import Card from '../components/Card.astro';
+
+const notes = await getCollection('notes');
+---
+
+<Layout title="sitehand probe netlify">
+  <h1>sitehand probe netlify</h1>
+  <p>This is a small test site used to check how Sitehand edits a real Astro project.</p>
+  <p><a href="/about">Read about us</a></p>
+  <Card title="Fast pages" text="Every page is plain HTML built ahead of time." />
+  <Card title="Plain words" text="The copy is short and easy to read." />
+  <Card title="Easy edits" text="Each line of text can be changed without code." />
+  <h2>Notes</h2>
+  <ul>
+    {notes.map((note) => (
+      <li><a href={`/notes/${note.id}/`}>{note.data.title}</a></li>
+    ))}
+  </ul>
+</Layout>
