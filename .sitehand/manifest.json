@@ -1,0 +1,61 @@
+{
+  "version": 2,
+  "site": {
+    "framework": "astro",
+    "frameworkVersion": null,
+    "schemaSource": "declared",
+    "build": {
+      "preset": "astro",
+      "outputDir": "dist"
+    },
+    "roots": {
+      "entries": [
+        "src/content"
+      ],
+      "assets": []
+    },
+    "serve": {
+      "htmlExtension": false,
+      "spaFallback": false
+    },
+    "routes": {},
+    "install": "npm"
+  },
+  "inputs": {
+    "src/content.config.ts": "ed3db36a84b35105aaa98da265be9cd4ecc98fe8",
+    "astro.config.mjs": "0654f132b20f6d863b44e8829672f6c91ad6498e",
+    "package.json": "5e63f9ff89b0c0a0bdb1a0db973f597ea747e1ad",
+    "package-lock.json": "5898aea8f8119a2f512cebc572e50b1b59b8b448",
+    ".sitehand/site.json": "235dff6a5b7a49e6f056f15fc640ee8b43ef7e40",
+    ".sitehand/schemas/notes.schema.json": "489e4998ba6790a4f937820088bf8fb5e032d0ae"
+  },
+  "collections": [
+    {
+      "name": "notes",
+      "layout": {
+        "kind": "glob",
+        "base": "src/content/notes",
+        "extensions": [
+          ".md"
+        ]
+      },
+      "jsonSchema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+          "title": {
+            "type": "string"
+          },
+          "description": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "title",
+          "description"
+        ]
+      },
+      "fieldHints": {}
+    }
+  ]
+}

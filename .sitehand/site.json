@@ -1,0 +1,32 @@
+{
+  "framework": "astro",
+  "build": {
+    "preset": "astro",
+    "outputDir": "dist"
+  },
+  "roots": {
+    "entries": [
+      "src/content"
+    ],
+    "assets": []
+  },
+  "serve": {
+    "htmlExtension": false,
+    "spaFallback": false
+  },
+  "routes": {},
+  "collections": [
+    {
+      "name": "notes",
+      "layout": {
+        "kind": "glob",
+        "base": "src/content/notes",
+        "extensions": [
+          ".md"
+        ]
+      },
+      "schema": ".sitehand/schemas/notes.schema.json"
+    }
+  ],
+  "install": "npm"
+}
