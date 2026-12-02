@@ -1,0 +1,22 @@
+{
+  "heading": "Simple pricing",
+  "intro": "Pick the plan that fits your team today and change it later if you need to. Every plan includes the same editor and the same fast pages.",
+  "starterName": "Starter",
+  "starterPrice": "$0 per month",
+  "starter1": "One site with up to five pages",
+  "starter2": "Edits by one person",
+  "starter3": "Help by email on working days",
+  "starterLink": "Start for free",
+  "teamName": "Team",
+  "teamPrice": "$12 per month",
+  "team1": "Three sites with any number of pages",
+  "team2": "Edits by up to five people",
+  "team3": "Full history of every change you make",
+  "teamLink": "Choose the team plan",
+  "studioName": "Studio",
+  "studioPrice": "$40 per month",
+  "studio1": "Unlimited sites for your clients",
+  "studio2": "Edits by your whole studio",
+  "studio3": "Priority help from a real person",
+  "studioLink": "Talk to us"
+}

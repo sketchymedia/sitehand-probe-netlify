@@ -1,36 +1,39 @@
+---
+import copy from "../../../content/copy/pricing-text.json";
+---
 <section id="pricing">
-  <h2>Simple pricing</h2>
-  <p>Pick the plan that fits your team today and change it later if you need to. Every plan includes the same editor and the same fast pages.</p>
+  <h2>{copy.heading}</h2>
+  <p>{copy.intro}</p>
   <div>
     <article>
-      <h3>Starter</h3>
-      <p>$0 per month</p>
+      <h3>{copy.starterName}</h3>
+      <p>{copy.starterPrice}</p>
       <ul>
-        <li>One site with up to five pages</li>
-        <li>Edits by one person</li>
-        <li>Help by email on working days</li>
+        <li>{copy.starter1}</li>
+        <li>{copy.starter2}</li>
+        <li>{copy.starter3}</li>
       </ul>
-      <a href="/about">Start for free</a>
+      <a href="/about">{copy.starterLink}</a>
     </article>
     <article>
-      <h3>Team</h3>
-      <p>$12 per month</p>
+      <h3>{copy.teamName}</h3>
+      <p>{copy.teamPrice}</p>
       <ul>
-        <li>Three sites with any number of pages</li>
-        <li>Edits by up to five people</li>
-        <li>Full history of every change you make</li>
+        <li>{copy.team1}</li>
+        <li>{copy.team2}</li>
+        <li>{copy.team3}</li>
       </ul>
-      <a href="/about">Choose the team plan</a>
+      <a href="/about">{copy.teamLink}</a>
     </article>
     <article>
-      <h3>Studio</h3>
-      <p>$40 per month</p>
+      <h3>{copy.studioName}</h3>
+      <p>{copy.studioPrice}</p>
       <ul>
-        <li>Unlimited sites for your clients</li>
-        <li>Edits by your whole studio</li>
-        <li>Priority help from a real person</li>
+        <li>{copy.studio1}</li>
+        <li>{copy.studio2}</li>
+        <li>{copy.studio3}</li>
       </ul>
-      <a href="/about">Talk to us</a>
+      <a href="/about">{copy.studioLink}</a>
     </article>
   </div>
 </section>
