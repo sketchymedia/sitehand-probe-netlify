@@ -1,4 +1,5 @@
 ---
+import copy from "../../../content/copy/faq-text.json";
 const faqs = [
   { question: 'What is this site for?', answer: 'It is a small test site. It lets us check that editing works on a real host before anything else is built on top of it.' },
   { question: 'Do I need to write code to make changes?', answer: 'No. You click on a line of text, type the new words and save the change.' },
@@ -9,8 +10,8 @@ const faqs = [
 ---
 
 <section id="faq">
-  <h2>Questions and answers</h2>
-  <p>Short answers to the things people ask most often about this probe. If your question is not here, send it to us and we will add it.</p>
+  <h2>{copy.heading}</h2>
+  <p>{copy.intro}</p>
   <dl>
     {faqs.map((faq) => (
       <div>

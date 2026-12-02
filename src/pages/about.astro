@@ -1,4 +1,5 @@
 ---
+import copy from "../../content/copy/about-text.json";
 import Layout from '../layouts/Layout.astro';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
@@ -8,11 +9,11 @@ import Cta from '../components/sections/Cta.astro';
 <Layout title="About" description="Why this small probe site exists and how to reach the people who look after it.">
   <Header />
   <main>
-    <h1>About this probe</h1>
-    <p>This site exists to test publishing and editing on a real host. It is built like a normal small business website, with a home page, a set of features, three pricing plans, a list of common questions and a few short notes. None of it describes a real product, and the prices are only there to fill the page.</p>
-    <p>Most of the words on these pages live inside the page templates, and only a small part comes from separate note files. That mix is on purpose. It lets us check that a person can change any visible sentence, wherever it is stored, and then see the new version go live after the next build.</p>
-    <h2>Contact us</h2>
-    <p>Send any questions about this probe to the team that looks after it, and we will reply as soon as we can, usually within two working days.</p>
+    <h1>{copy.title}</h1>
+    <p>{copy.para1}</p>
+    <p>{copy.para2}</p>
+    <h2>{copy.contactHeading}</h2>
+    <p>{copy.contactText}</p>
     <Cta heading="Want to see an edit go live?" text="Change a line on this page, save it and check back in a minute to see the new words in place." />
   </main>
   <Footer />

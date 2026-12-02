@@ -1,0 +1,7 @@
+{
+  "title": "About this probe",
+  "para1": "This site exists to test publishing and editing on a real host. It is built like a normal small business website, with a home page, a set of features, three pricing plans, a list of common questions and a few short notes. None of it describes a real product, and the prices are only there to fill the page.",
+  "para2": "Most of the words on these pages live inside the page templates, and only a small part comes from separate note files. That mix is on purpose. It lets us check that a person can change any visible sentence, wherever it is stored, and then see the new version go live after the next build.",
+  "contactHeading": "Contact us",
+  "contactText": "Send any questions about this probe to the team that looks after it, and we will reply as soon as we can, usually within two working days."
+}
