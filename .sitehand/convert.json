@@ -1,0 +1,178 @@
+{
+  "version": 1,
+  "sourceCommit": "bf196af7552c14d1e7dd5d6bba272538bf4a65c4",
+  "files": [
+    {
+      "file": "src/components/Footer.astro",
+      "entryId": "footer-text",
+      "hash": "a3e78669e10d8240224d7e1c48ac361aac4cbdf8c29b804987ba2007db05fa5a",
+      "keys": [
+        "builtFor",
+        "company1",
+        "company2",
+        "companyHeading",
+        "help1",
+        "help2",
+        "help3",
+        "helpHeading",
+        "product1",
+        "product2",
+        "product3",
+        "productHeading"
+      ],
+      "routes": [
+        "*"
+      ],
+      "runId": "diy-f598659433ba"
+    },
+    {
+      "file": "src/components/Header.astro",
+      "entryId": "header-text",
+      "hash": "30141eeb33ef45c53c9e11baa8e2463f5c76c84e2f75c46327827d2f8c3eea51",
+      "keys": [
+        "brand"
+      ],
+      "routes": [
+        "*"
+      ],
+      "runId": "diy-f598659433ba"
+    },
+    {
+      "file": "src/components/sections/Cta.astro",
+      "entryId": "cta-text",
+      "hash": "8ddbdaa97062c1cfb9bb9337e0ef730ed5538b7070fb65c469c32b4fd871c7e8",
+      "keys": [
+        "button"
+      ],
+      "routes": [
+        "/",
+        "/about"
+      ],
+      "runId": "diy-f598659433ba"
+    },
+    {
+      "file": "src/components/sections/Faq.astro",
+      "entryId": "faq-text",
+      "hash": "bf58264c8c087614f624b97ff6aca0e1ea0508874920349132b0c15f13fdfa7e",
+      "keys": [
+        "heading",
+        "intro"
+      ],
+      "routes": [
+        "/"
+      ],
+      "runId": "diy-f598659433ba"
+    },
+    {
+      "file": "src/components/sections/Hero.astro",
+      "entryId": "hero-text",
+      "hash": "ed9ff31a9d0c6551cbf4134a59d3f362b609a1f2040eeb968bdd15688b23f00c",
+      "keys": [
+        "featuresLink",
+        "intro",
+        "pricingLink",
+        "title"
+      ],
+      "routes": [
+        "/"
+      ],
+      "runId": "diy-f598659433ba"
+    },
+    {
+      "file": "src/components/sections/Pricing.astro",
+      "entryId": "pricing-text",
+      "hash": "734feee96921b806b4b92390c752a5b261c581353bc21a6e60c7f3fa82d12e0a",
+      "keys": [
+        "heading",
+        "intro",
+        "starter1",
+        "starter2",
+        "starter3",
+        "starterLink",
+        "starterName",
+        "starterPrice",
+        "studio1",
+        "studio2",
+        "studio3",
+        "studioLink",
+        "studioName",
+        "studioPrice",
+        "team1",
+        "team2",
+        "team3",
+        "teamLink",
+        "teamName",
+        "teamPrice"
+      ],
+      "routes": [
+        "/"
+      ],
+      "runId": "diy-f598659433ba"
+    },
+    {
+      "file": "src/pages/about.astro",
+      "entryId": "about-text",
+      "hash": "7d51bd24679589fb27a5672b234493e6ce89eb4c73a968065a03274177e78895",
+      "keys": [
+        "contactHeading",
+        "contactText",
+        "para1",
+        "para2",
+        "title"
+      ],
+      "routes": [
+        "/about"
+      ],
+      "runId": "diy-f598659433ba"
+    },
+    {
+      "file": "src/pages/index.astro",
+      "entryId": "index-text",
+      "hash": "83372d260d80f9986a55682812a71377117ec88c148f647cf0b5a29af3f9826e",
+      "keys": [
+        "notesHeading"
+      ],
+      "routes": [
+        "/"
+      ],
+      "runId": "diy-f598659433ba"
+    }
+  ],
+  "runs": [
+    "diy-f598659433ba"
+  ],
+  "orphanedKeys": [],
+  "viewOnly": [
+    {
+      "file": "src/pages/about.astro",
+      "texts": [
+        {
+          "reason": "component_prop"
+        },
+        {
+          "reason": "component_prop"
+        },
+        {
+          "reason": "component_prop"
+        }
+      ],
+      "routes": [
+        "/about"
+      ]
+    },
+    {
+      "file": "src/pages/index.astro",
+      "texts": [
+        {
+          "reason": "component_prop"
+        },
+        {
+          "reason": "component_prop"
+        }
+      ],
+      "routes": [
+        "/"
+      ]
+    }
+  ]
+}

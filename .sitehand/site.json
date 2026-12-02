@@ -6,7 +6,8 @@
   },
   "roots": {
     "entries": [
-      "src/content"
+      "src/content",
+      "content"
     ],
     "assets": []
   },
@@ -26,6 +27,17 @@
         ]
       },
       "schema": ".sitehand/schemas/notes.schema.json"
+    },
+    {
+      "name": "copy",
+      "layout": {
+        "kind": "glob",
+        "base": "content/copy",
+        "extensions": [
+          ".json"
+        ]
+      },
+      "schema": ".sitehand/schemas/copy.schema.json"
     }
   ],
   "install": "npm"
